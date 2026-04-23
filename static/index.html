@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>智能问答机器人（模拟数据）</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="title">
+          <div class="title__name">智能问答机器人</div>
+          <div class="title__sub">多 Agent（Router）· SSE 流式</div>
+        </div>
+        <div class="actions">
+          <button id="clearBtn" class="btn btn--secondary" type="button">清空对话</button>
+        </div>
+      </header>
+
+      <main id="chat" class="chat" aria-live="polite"></main>
+
+      <footer class="composer">
+        <input
+          id="input"
+          class="composer__input"
+          type="text"
+          placeholder="输入：北京天气怎么样 / 看看今天新闻 / 我要退票"
+          autocomplete="off"
+        />
+        <button id="sendBtn" class="btn" type="button">发送</button>
+      </footer>
+    </div>
+
+    <script src="/static/app.js?v=20260423"></script>
+  </body>
+</html>
+
